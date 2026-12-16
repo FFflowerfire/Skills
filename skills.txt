@@ -1,0 +1,6 @@
+1.find that device's all can use LKM root'bug
+2.no yes of user.Don't do setting can do warring or error of system's do it
+3.if user's device have a bug don't setting can warring user
+4.if need setting mm_struct of id binary don't interruption dd
+5.you can use github all tool but don't Participate all
+
